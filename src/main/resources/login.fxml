@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox fx:controller="org.example.Controllers.LoginController"
+      xmlns:fx="http://javafx.com/fxml"
+      spacing="10" alignment="CENTER"
+      prefWidth="300" prefHeight="150" style="-fx-padding:20;">
+
+    <TextField fx:id="emailField" promptText="Email"/>
+    <PasswordField fx:id="passwordField" promptText="Password"/>
+    <Button text="Login" onAction="#login"/>
+
+</VBox>
